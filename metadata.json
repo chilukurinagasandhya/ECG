@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI ECG Interpreter",
+  "description": "An application for cardiologists to perform real-time interpretation of standard 12-lead ECGs using AI. Users can upload an ECG image for an automated analysis, which includes diagnostic findings, measurements, and visual explanations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
